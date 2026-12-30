@@ -69,6 +69,8 @@ section{padding:clamp(56px,5.2vw,92px) 0}
 .film img,.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--at,82% 40%)}
 .js .film video{opacity:0;transition:opacity .5s}
 .js .film video.on{opacity:1}
+/* scripts off: a browser forces its own black player over the picture, and the map can't draw, so show the picture and leave the map out */
+html:not(.js) .film video,html:not(.js) .map{display:none}
 
 /* first screen */
 .hero{position:relative;padding:0;overflow:hidden;background:var(--plaster)}
