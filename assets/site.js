@@ -77,6 +77,8 @@
       if (((sheet && !sheet.hidden) || (about && !about.hidden)) && waited < 60000) { waited += 1500; setTimeout(tryOpen, 1500); return; }
       if (!wasSeen() && why.hidden) open(why);
     };
-    setTimeout(tryOpen, 5000);
+    // five seconds from when the page has finished loading, so it never lands on a half-drawn page
+    var begin = function () { setTimeout(tryOpen, 5000); };
+    if (d.readyState === "complete") begin(); else addEventListener("load", begin, { once: true });
   }
 })();
