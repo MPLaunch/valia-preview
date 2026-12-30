@@ -301,7 +301,7 @@ html:not(.js) .film video,html:not(.js) .map{display:none}
   .svc .film::after{display:none}
   .svc .left{padding-inline:var(--pad)}
   .svc .say{padding:26px 0 40px;max-width:none}
-  .pbar{position:fixed;left:0;right:0;bottom:0;z-index:38;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,238,.97);border-top:1px solid var(--line);transition:transform .25s}
+  .pbar{position:fixed;left:0;right:0;bottom:0;z-index:38;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid var(--line);transition:transform .25s}
   .js .pbar.hide{transform:translateY(110%)}
   .pbar .btn{min-height:50px;padding:8px 10px;font-size:16px}
   .foot{padding-bottom:26px}
@@ -346,7 +346,7 @@ html:not(.js) .film video,html:not(.js) .map{display:none}
   .gift .in{width:auto;padding:18px 0 0}
   .map{min-height:280px}
   .hero .film,.svc .film{--at:50% 40%}
-  .hero .film{height:47svh;min-height:300px}
+  .hero .film{height:clamp(236px,calc(100svh - 382px),47svh);min-height:0}      /* the words and both buttons fit under it on an iPhone with its bars showing */
   .hero-in{padding-bottom:30px}
   .svc .film{height:33svh;min-height:240px}
   .svc .say{padding:14px 0 34px}
