@@ -57,6 +57,8 @@ section{padding:clamp(56px,5.2vw,92px) 0}
 .js .top:not(.solid) .logo .lw{display:none}
 .js .top:not(.solid) .bar{align-items:start;padding-top:20px}
 .js .top:not(.solid) .logo{padding:0}
+.js .top:not(.solid) .act{gap:12px}
+.js .top:not(.solid) .tel{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:var(--leaf-s);background:rgba(255,253,249,.76)}
 .sheet{position:fixed;inset:0;z-index:39;background:var(--cream);padding:108px 26px 120px;overflow:auto}
 .sheet[hidden]{display:none}
 .sheet a{display:block;font-family:var(--serif);font-size:27px;line-height:1.3;padding:14px 0;text-decoration:none;border-bottom:1px solid var(--line)}
@@ -91,7 +93,7 @@ section{padding:clamp(56px,5.2vw,92px) 0}
 .t h3{margin-top:20px}
 .t .nm{margin:5px 0 0;color:var(--gold-d);font-weight:600;font-size:.94em;line-height:1.4}
 .t .tx{margin:9px 0 0;color:var(--ink2);font-size:.97em;line-height:1.55}
-.t .pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin:auto 0 0;padding-top:14px;font-weight:600}
+.t .pr{max-width:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin:auto 0 0;padding-top:14px;font-weight:600}
 .t .pr b{font-family:var(--serif);font-weight:500;font-size:1.28em}
 .t .pr .go{margin-left:auto}
 .t-med{grid-column:span 4}
@@ -283,7 +285,10 @@ section{padding:clamp(56px,5.2vw,92px) 0}
   .t-big,.t-med{grid-column:span 12}
   .t-med .film{flex-basis:340px}
   .also ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .house .wrap,.what,.two,.words .wrap{grid-template-columns:1fr}
+  .what,.two,.words .wrap{grid-template-columns:1fr}
+  .house{padding:104px 0}
+  .house .wrap{gap:44px}
+  .who{width:min(468px,82%)}
   .last .cta{justify-content:flex-start}
   .q3{grid-template-columns:repeat(3,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -300,6 +305,8 @@ section{padding:clamp(56px,5.2vw,92px) 0}
   .foot nav a,.foot .r a{display:inline-block;padding:10px 0}
   .go,.crumb a{padding:12px 0}
   .pr .go,.t-big .cta .go{margin-block:-12px}
+  .what blockquote,.last blockquote,.house blockquote{max-width:31em}
+  .rate{padding:9px 0;margin-top:17px}
   .tabs{display:flex;gap:10px;padding:0 var(--pad) 98px}
   .ctab,.ctab.a,.ctab.b{position:static;writing-mode:horizontal-tb;transform:none;padding:14px 16px;border-radius:8px;font-size:14px}
 }
@@ -323,6 +330,9 @@ section{padding:clamp(56px,5.2vw,92px) 0}
   .also{margin-top:36px;padding-top:24px}
   .also ul{grid-template-columns:1fr}
   .house{padding:92px 0 60px}
+  .house .wrap{grid-template-columns:1fr;gap:40px}
+  .who{width:100%}
+  .who .ring{width:134%;top:50%}
   .visit{margin-top:34px}
   .q3{grid-template-columns:1fr;gap:26px}
   .words .score{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:center}
@@ -343,7 +353,7 @@ section{padding:clamp(56px,5.2vw,92px) 0}
   .facts{margin-top:16px;padding-top:14px}
   .facts b{font-size:27px}
   .svc .cta{margin-top:18px}
-  .rate{margin-top:20px}
+  .rate{margin-top:11px}
   .what .film{--at:50% 50%;aspect-ratio:4/3}
   .steps{grid-template-columns:1fr;gap:34px}
   .steps .film{aspect-ratio:4/3}
