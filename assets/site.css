@@ -106,6 +106,7 @@ html:not(.js) .film video,html:not(.js) .map{display:none}
 .t-big .in{position:relative;z-index:2;width:46%;padding:40px 0 40px 44px}
 .t-big h3{margin:0;font-size:clamp(26px,calc(.7vw + 19px),34px);line-height:1.18}
 .t-big .tx{color:var(--ink);font-size:1em}
+.t-big .nm{color:#6f4720}
 .t-big .pr{margin:16px 0 0;padding:0;gap:4px 14px}
 .t-big .cta{margin-top:22px;align-items:center;gap:12px 24px}
 .also{margin-top:52px;padding-top:30px;border-top:1px solid var(--line)}
